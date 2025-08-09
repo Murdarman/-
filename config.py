@@ -1,0 +1,18 @@
+TELEGRAM_TOKEN = ''
+CHANNEL_ID = 0
+CHANNEL_LINK = ''
+ADMIN_USERNAMES = []
+
+INVITE_LINK_EXPIRATION = 0
+
+def is_admin(user):
+    return False
+
+TARIFFS = {}
+
+WEBHOOK_SECRET = ''
+
+DA_WEBHOOK_SECRET = ''
+DA_LOGIN = ''
+DA_MIN_AMOUNT = 0
+DA_ACCESS_TOKEN = ''
